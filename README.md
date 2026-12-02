@@ -22,8 +22,22 @@ Platforms: Linux, macOS, Windows. See [Platform support](#platform-support).
 
 ## Quick start
 
+### For Linux or Mac: 
 ```
 python stress_test_max.py --duration 100 --ram-percent 100 --temp-limit 1000 --profile max
+```
+
+```
+python3 stress_test_max.py --duration 100 --ram-percent 100 --temp-limit 1000 --profile max
+```
+
+### For windows: 
+```
+python.exe stress_test_max.py --duration 100 --ram-percent 100 --temp-limit 1000 --profile max
+```
+
+```
+pythonw.exe stress_test_max.py --duration 100 --ram-percent 100 --temp-limit 1000 --profile max
 ```
 
 That is: hold full load for 100 s, try to take 100% of available RAM + swap + zram, never stop for temperature, use every stressor with auto-escalation.
